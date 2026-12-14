@@ -27,6 +27,23 @@ body{font-size:clamp(23px,2.4vw,27px);line-height:1.28}
 /* Access: two lines maximum on phones. */
 .access{display:grid;grid-template-columns:1fr;gap:4px;padding:8px 0 10px}.access-first{display:flex;justify-content:space-between;align-items:baseline;gap:6px;min-width:0}.access-first .time,.access-first a{white-space:nowrap;line-height:1.15;font-size:clamp(15px,4.7vw,21px)}.access .appointment{font-size:clamp(18px,5.1vw,22px);line-height:1.15;white-space:nowrap}.access-first a{font-weight:500}.access-first .time{color:var(--gold)}
 @media(min-width:681px){.access{display:flex;align-items:baseline;gap:20px;justify-content:space-between}.access-first{flex:1;justify-content:flex-start;gap:22px}.access-first .time,.access-first a{font-size:20px}}
+
+/* Dark editorial palette — charcoal and graphite, no light section backgrounds. */
+:root{--dark:#191919;--graphite:#343536;--paper:#f3eee6;--accent:#e5bc83;--line:#555658;--muted:#c5c1bb;--graphite-text:#e5e3df;--section-rule:#55504a}
+body{background:var(--dark)}
+.paper{background:var(--graphite);color:var(--paper)}
+.hero{background:#202020}.herofigure{background:#191919}.feature{background:#202020}.workshop{background:#191919}.about{background:#202020}
+main>section+section{border-top:1px solid var(--section-rule)}
+.paper .sectionhead{border-left:2px solid #b69a75;padding-left:14px}
+.paper .sectionhead .kicker,.paper .sectionhead .arrowlink,.paper .path .kicker,.paper .path .arrowlink,.paper .recovery .arrowlink,.paper .bench-rate .kicker,.paper .bench-rate h3,.paper .bench-rate .arrowlink,.paper .faq summary:after{color:var(--gold)}
+.paper .work figcaption span:last-child,.paper .path p,.paper .recovery p,.paper .faq details p,.paper .bench-rate p,.paper .mini{color:var(--graphite-text)}
+.paper .work figcaption b,.paper .path h3,.paper .recovery h3,.paper .faq summary{color:var(--paper)}
+.paper .work img,.paper .path img,.paper .bench-photo img{outline:1px solid #ffffff20;outline-offset:-1px}
+.paper .path+.path{border-left:1px solid var(--line);padding-left:clamp(15px,2.4vw,27px)}
+.paper .bench-rate,.paper .bench-rate-divider,.paper .recovery,.paper .faq details{border-color:var(--line)}
+.paper .faq h2{border-left:2px solid #b69a75;padding-left:14px}
+.price,.ws-price{border-color:#61594f}
+@media(max-width:680px){.paper .path+.path{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:24px}.paper .sectionhead,.paper .faq h2{padding-left:12px}}
 </style></head><body>
 <header class="wrap"><div class="brandbar"><a class="brand" href="#top">Bottega MarcoAurelio<small data-e="Goldsmith · Rome" data-i="Orafo · Roma">Orafo · Roma</small></a><button aria-label="English version" class="lang" id="language" type="button">ENG ↗</button></div><nav aria-label="Menu" class="nav"><a class="wa" href="https://wa.me/393482762842">WhatsApp</a><a href="sms:+393482762842">SMS</a><a class="gallery" href="#opere"><img alt="" src="assets/restyling-2026/test2-01.jpg"/><span><b data-e="Gallery" data-i="Galleria">Galleria</b><small data-e="The jewels ↗" data-i="Le opere ↗">Le opere ↗</small></span></a><a data-e="FAQ" data-i="Domande" href="#faq">Domande</a></nav><div class="access"><div class="access-first"><strong class="time">18:00–21:00</strong><a data-e="Campo de’ Fiori ↗" data-i="Campo de’ Fiori ↗" href="https://www.google.com/maps/search/?api=1&amp;query=Campo+de%27+Fiori+Roma">Campo de’ Fiori ↗</a></div><strong class="appointment" data-e="By appointment only" data-i="Solo su appuntamento">Solo su appuntamento</strong></div></header>
 <main id="top"><section class="hero"><div class="herofigure"><img alt="Arabesco nero, bronzo e diamanti neri" data-ae="Black Arabesco, bronze and black diamonds" data-ai="Arabesco nero, bronzo e diamanti neri" src="assets/restyling-2026/test2-02.jpg"/></div><div class="manifesto"><div class="kicker" data-e="A workshop. In the heart of Rome." data-i="Una Bottega. Nel cuore di Roma.">Una Bottega. Nel cuore di Roma.</div><h1><span data-e="This is not a traditional" data-i="Non è un negozio">Non è un negozio</span><br/><em data-e="jewellery shop." data-i="tradizionale.">tradizionale.</em></h1><p data-e="Here you can choose a piece, commission a jewel, make it with your own hands or give new life to something you already own." data-i="Qui puoi scegliere un’opera, commissionare un gioiello, crearlo con le tue mani o dare nuova vita a quello che possiedi.">Qui puoi scegliere un’opera, commissionare un gioiello, crearlo con le tue mani o dare nuova vita a quello che possiedi.</p><a class="arrowlink" href="https://wa.me/393482762842"><span data-e="Message to book · please don’t call" data-i="Scrivi per un appuntamento · non telefonare">Scrivi per un appuntamento · non telefonare</span> ↗</a></div></section>
