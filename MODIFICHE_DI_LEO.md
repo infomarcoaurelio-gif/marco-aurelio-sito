@@ -4,19 +4,25 @@ Registro delle modifiche tecniche al sito fatte da Leo. La voce più recente va 
 
 Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo file è pubblico: non scriverci nulla di privato.
 
-## Da decidere (sceglie la Bottega)
-
-**Prezzi diversi tra home e pagina `/en`** (visto il 22/12/2026)
-
-| Voce | Home (italiano e bottone ENG) | Pagina `/en` |
-|---|---|---|
-| Fede etrusca, coppia | da 980 euro | da 900 euro |
-| Workshop | 440 euro a persona, due persone, due anelli | da 390 euro a persona, anello o pendente etrusco |
-| Banco in autonomia | 50 euro l'ora, fisso | da 90 a 50 euro l'ora, a scalare |
-
-Proposta: tenere una sola versione inglese, quella del bottone ENG, e far puntare `/en` a quella.
-
 ## Registro
+
+### 23/12/2026: prezzi di `/en` uguali alla home
+
+- **Firma:** Leo + Claude Code (Opus 5.6)
+- **Cosa è cambiato:** la pagina `/en` aveva ancora prezzi e offerte vecchi. Ora sono gli stessi della home, in italiano e in inglese:
+
+| Voce | Prima su `/en` | Ora |
+|---|---|---|
+| Fede etrusca, coppia | da 900 euro | da 980 euro |
+| Workshop | da 390 euro a persona, anello o pendente etrusco | 440 euro a persona, 880 per due: due incontri, due anelli in argento |
+| Apprendistato, primo incontro | non indicato | minimo 230 euro |
+| Apprendistato, terza ora | non indicata | 50 euro |
+| Banco in autonomia | da 90 a 50 euro l'ora, a scalare | 50 euro l'ora |
+
+  Aggiornati anche i testi che descrivono workshop e apprendistato e le tre risposte con i prezzi nelle domande frequenti. `/en` è stata aggiunta alla `sitemap.xml`.
+- **Perché:** valgono i prezzi della versione italiana. Chi apriva `/en` ne vedeva di vecchi.
+- **File toccati:** `en.html`, `sitemap.xml`, `MODIFICHE_DI_LEO.md`
+- **Da ricontrollare:** niente di datato. A ogni cambio di prezzo vanno aggiornati i tre posti indicati in `AGENTS.md`.
 
 ### 22/12/2026: parte tecnica e link alla scheda Google
 
