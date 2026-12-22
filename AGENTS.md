@@ -41,9 +41,21 @@ Firma: Marco Aurelio + ChatGPT (modello)
 7. **Non togliere** dalle pagine `description`, `canonical` e i tag `og:`, e non cancellare `robots.txt`, `sitemap.xml`, `404.html`, `_redirects`.
 8. **Questo repository è pubblico.** Non scriverci nulla di privato, nemmeno nei registri o nei commit.
 
+## Impaginazione
+
+La maggior parte dei visitatori arriva dal telefono: il telefono viene prima. Il computer ha un blocco di stile suo, in fondo a `<style>`, che inizia con `/* COMPUTER (da 681px in su)` e non tocca il telefono.
+
+1. **Un solo margine.** Titoli, testi, foto e bottoni di ogni sezione iniziano e finiscono sulle stesse due linee verticali. Niente margini o larghezze diversi per una sola sezione.
+2. **Foto accanto al suo testo**, in due colonne uguali. Una sezione con una sola foto e un solo testo usa le due colonne: non lasciare metà pagina vuota.
+3. **Foto affiancate alla stessa altezza**, con le didascalie sulla stessa riga.
+4. **Stessi caratteri e stesse misure.** Una sezione nuova riprende titoli, testi e spazi di una che c'è già.
+5. **Stesso stile in due file.** Il blocco COMPUTER è identico in `index.html` e in `en.html`: se cambia in uno, va copiato nell'altro.
+6. **Niente sopra i testi.** Il bottone per tornare in alto compare solo dopo la prima schermata. Non aggiungere altri elementi fissi sullo schermo.
+7. **Una modifica per il computer non deve cambiare il telefono**, e viceversa. Controllare sempre tutti e due.
+
 ## Dopo ogni modifica
 
-1. Riaprire il sito dal telefono, in italiano e con il bottone ENG.
+1. Riaprire il sito dal telefono e dal computer, in italiano e con il bottone ENG, e scorrere fino in fondo.
 2. Aggiungere una voce in cima al registro giusto:
    - lavoro chiesto da Marco Aurelio: `MODIFICHE_MARCO_AURELIO.md`
    - lavoro fatto da Leo: `MODIFICHE_DI_LEO.md`

@@ -6,6 +6,19 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 
 ## Registro
 
+### 23/12/2026: versione computer allineata e bottone "torna in alto"
+
+- **Firma:** Leo + Claude Code (Opus 5.6)
+- **Cosa è cambiato:**
+  - **Computer:** foto, titoli e testi di tutte le sezioni partono dalla stessa linea e finiscono sulla stessa linea. Le foto stanno accanto al loro testo, le tre opere hanno la stessa altezza, le tre tariffe dell'apprendistato sono affiancate. Titoli e testi sono un po' più piccoli. La barra dorata accanto ai titoli resta solo sul telefono.
+  - **Telefono:** l'impaginazione è la stessa di prima. Cambia solo il bottone per tornare in alto: copriva il "non" di "non telefonare" nella prima schermata. Ora compare dopo aver scorso circa una schermata.
+  - Le stesse modifiche sono su `/en`.
+  - Nuova sezione "Impaginazione" in `AGENTS.md`.
+  - Testi, prezzi e foto sono gli stessi.
+- **Perché:** sul computer testi e foto non erano allineati e alcune sezioni restavano mezze vuote. Le regole servono a non tornare al punto di partenza con le prossime modifiche.
+- **File toccati:** `index.html`, `en.html`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`
+- **Da ricontrollare:** niente di datato. A ogni sezione nuova, guardare la pagina sia dal telefono sia dal computer.
+
 ### 23/12/2026: prezzi di `/en` uguali alla home
 
 - **Firma:** Leo + Claude Code (Opus 5.6)

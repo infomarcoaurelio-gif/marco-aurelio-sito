@@ -59,6 +59,72 @@ main>section#faq{background:var(--graphite)}
 .bottega-method{max-width:1180px;margin:auto;padding:clamp(20px,4vw,48px) clamp(15px,4vw,55px);display:grid;grid-template-columns:minmax(0,0.65fr) minmax(0,1.35fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--dark);border-top:1px solid var(--section-rule)}.bottega-method figure{margin:0;max-width:300px;justify-self:center}.bottega-method img{height:auto;outline:1px solid #ffffff20;outline-offset:-1px}.bottega-method-copy{font-size:clamp(22px,2.4vw,27px);line-height:1.28;color:var(--paper)}.bottega-method-copy p+p{margin-top:16px}.bottega-method-copy p:first-child{color:var(--gold)}@media(max-width:680px){.bottega-method{grid-template-columns:1fr;gap:18px}.bottega-method-copy{grid-row:1;font-size:clamp(21px,5.8vw,25px)}.bottega-method figure{width:min(70%,270px)}}
 
 .cartello-zoom{display:block;width:100%;padding:0;border:0;background:none;color:inherit;cursor:zoom-in}
+
+/* COMPUTER (da 681px in su): una sola griglia per tutte le sezioni. Il telefono non passa di qui.
+   Stesso blocco in index.html e in en.html. Regole: AGENTS.md, "Impaginazione". */
+@media(min-width:681px){
+:root{--side:max(32px,calc((100% - 1120px)/2));--gap:clamp(28px,4.4vw,60px);--text:clamp(19px,1.55vw,21px)}
+body{font-size:var(--text);line-height:1.5}
+.wrap,.wrap.faq,.bottega-teaser,.bottega-method{max-width:none;padding-inline:var(--side)}
+h2,.ws-head h2{font-size:clamp(34px,4vw,54px);line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(44px,5.7vw,76px)}
+.manifesto p{font-size:clamp(21px,1.75vw,24px);line-height:1.45}
+.feature p,.feature p[style],.about p,.path p,.recovery p,.faq details p,.bench-text,.bench-rate p,.ws-copy p{font-size:var(--text)!important;line-height:1.5}
+.feature .ws-sub,.workshop .ws-sub{font-size:clamp(22px,2vw,27px)!important;line-height:1.25}
+.bottega-method-copy{font-size:clamp(20px,1.75vw,24px);line-height:1.45}
+.feature .visual small,.price small,.mini{font-size:17px;line-height:1.4}
+.arrowlink,.sectionhead .arrowlink,.cta,.ws-cta,.ws-learning-link{font-size:19px}
+.price b{font-size:clamp(28px,2.6vw,36px);line-height:1.2;text-wrap:balance}
+.work figcaption{font-size:18px}
+/* foto a sinistra, testo a destra: due colonne uguali, stessi bordi della testata */
+.hero,.feature,.about,.workshop,.bottega-method{max-width:none;margin:0;padding:clamp(34px,4.4vw,60px) var(--side);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:var(--gap);align-items:center;overflow:visible}
+.herofigure img{object-fit:cover}
+.manifesto,.feature .copy,.about .copy,.ws-head,.ws-copy{padding:0}
+.feature,.about{align-items:stretch}
+.feature .visual{min-height:0}
+.about img{max-height:none;aspect-ratio:1/1;height:100%}
+.bottega-method{border-top:0;padding-bottom:clamp(20px,2.6vw,36px)}
+.bottega-method figure{max-width:none;width:100%;justify-self:stretch}
+.bottega-method img{aspect-ratio:1/1;object-fit:cover;object-position:50% 62%}
+/* titoli: stesso filo di partenza dei testi e delle foto */
+.paper .sectionhead,.paper .faq h2{border-left:0;padding-left:0}
+.works{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+/* workshop: foto accanto al titolo, sotto il testo su due colonne */
+.workshop{grid-template-areas:'photo heading' 'copy copy';row-gap:clamp(24px,2.8vw,38px)}
+.ws-head{align-self:center}
+.ws-main{align-self:stretch}
+.ws-copy{columns:2;column-gap:var(--gap)}
+.ws-copy>*{break-inside:avoid}
+.ws-copy>p:nth-of-type(4){break-before:column;margin-top:0}
+/* apprendistato: foto accanto al testo, sotto le tre tariffe affiancate */
+.bench-learning .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:var(--gap);align-items:start}
+.bench-learning .sectionhead{grid-column:1/-1}
+.bench-learning .bench-grid{display:contents}
+.bench-photo{margin:0;max-width:none}
+.bench-rate{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:26px 0 0;margin-top:clamp(24px,2.8vw,38px)}
+/* percorsi: un riquadro solo diventa foto + testo, due riquadri restano affiancati */
+.pathgrid{gap:var(--gap)}
+.paper .path+.path{border-left:0;padding-left:0}
+.path p{max-width:none}
+.path:only-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto auto 1fr;column-gap:var(--gap);justify-items:start}
+.path:only-child>*{grid-column:2}
+.path:only-child>img{grid-column:1;grid-row:1/span 6;margin:0}
+.path:only-child>.kicker{grid-row:2}
+.path:only-child>h3{grid-row:3}
+.path:only-child>p{grid-row:4}
+.path:only-child>.arrowlink{grid-row:5}
+/* domande e botta e risposta: larghezza di lettura, stesso margine sinistro */
+.faq summary{font-size:22px}
+.faq details p{max-width:75ch}
+#botta-e-risposta .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(5,auto) 1fr;column-gap:var(--gap);align-items:start}
+#botta-e-risposta .faq>*{grid-column:1}
+#botta-e-risposta .faq>figure{grid-column:2;grid-row:1/span 6;margin:0!important}
+}
+@media(min-width:1000px){
+.bench-rate{columns:3;column-gap:var(--gap)}
+.bench-rate-divider{display:none}
+.bench-rate-divider+.kicker{break-before:column}
+}
 </style></head><body>
 <header class="wrap"><div class="brandbar"><a class="brand" href="#top">Bottega MarcoAurelio<small data-e="Goldsmith · Rome" data-i="Orafo · Roma">Orafo · Roma</small></a><button aria-label="English version" class="lang" id="language" type="button">ENG ↗</button></div><nav aria-label="Menu" class="nav"><a class="wa" href="https://wa.me/393482762842">WhatsApp</a><a href="sms:+393482762842">SMS</a><a class="gallery" href="#opere"><img alt="" src="assets/restyling-2026/test2-01.jpg"/><span><b data-e="Gallery" data-i="Galleria">Galleria</b><small data-e="The jewels ↗" data-i="Le opere ↗">Le opere ↗</small></span></a><a data-e="FAQ" data-i="Domande" href="#faq">Domande</a></nav><div class="access"><div class="access-first"><strong class="time">18:00–21:00</strong><a data-e="Campo de’ Fiori ↗" data-i="Campo de’ Fiori ↗" href="https://www.google.com/maps/search/?api=1&amp;query=BOTTEGA+Marcoaurelio+Via+dei+Cappellari+21+Roma&amp;query_place_id=ChIJd8YUsEVgLxMRPG4uiRRCVw4">Campo de’ Fiori ↗</a></div><strong class="appointment" data-e="By appointment only" data-i="Solo su appuntamento">Solo su appuntamento</strong></div></header>
 <main id="top"><section class="hero"><div class="herofigure"><img alt="Arabesco nero, bronzo e diamanti neri" data-ae="Black Arabesco, bronze and black diamonds" data-ai="Arabesco nero, bronzo e diamanti neri" src="assets/restyling-2026/test2-02.jpg"/></div><div class="manifesto"><h1><span style="color:var(--gold)" data-e="Bottega" data-i="Bottega">Bottega</span> <span data-e="is not a traditional" data-i="non è un negozio">non è un negozio</span> <em data-e="jewellery shop." data-i="tradizionale.">tradizionale.</em></h1><p data-e="In the heart of Rome, you can choose a piece, commission a jewel, make it with your own hands or give new life to something you already own." data-i="Nel cuore di Roma, puoi scegliere un’opera, commissionare un gioiello, crearlo con le tue mani o dare nuova vita a quello che possiedi.">Nel cuore di Roma, puoi scegliere un’opera, commissionare un gioiello, crearlo con le tue mani o dare nuova vita a quello che possiedi.</p><a class="arrowlink" href="https://wa.me/393482762842"><span data-e="Message to book · please don’t call" data-i="Scrivi per un appuntamento · non telefonare">Scrivi per un appuntamento · non telefonare</span> ↗</a></div></section>
@@ -75,5 +141,5 @@ main>section#faq{background:var(--graphite)}
 <div aria-label="Foto" aria-modal="true" class="lightbox" hidden="" id="lightbox" role="dialog"><button aria-label="Close" type="button">×</button><img alt=""/></div><script>
 let lang='it';const langButton=document.getElementById('language');langButton.addEventListener('click',()=>{lang=lang==='it'?'en':'it';document.documentElement.lang=lang;document.querySelectorAll('[data-i]').forEach(x=>x.textContent=lang==='it'?x.dataset.i:x.dataset.e);document.querySelectorAll('[data-ai]').forEach(x=>x.alt=lang==='it'?x.dataset.ai:x.dataset.ae);langButton.textContent=lang==='it'?'ENG ↗':'ITA ↗';langButton.setAttribute('aria-label',lang==='it'?'English version':'Versione italiana');});const lb=document.getElementById('lightbox');let last;function closeBox(){lb.classList.remove('open');lb.hidden=true;document.body.style.overflow='';if(last)last.focus()}document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{last=b;lb.querySelector('img').src=b.querySelector('img').src;lb.querySelector('img').alt=b.querySelector('img').alt;lb.hidden=false;lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('button').focus()}));lb.addEventListener('click',e=>{if(e.target!==lb.querySelector('img'))closeBox()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)closeBox()});document.querySelector('a[href="#fedi-info"]').addEventListener('click',()=>document.getElementById('fedi-info').open=true);
 </script><button aria-label="Torna in alto" hidden="" id="bottega-top" title="Torna in alto" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></button><script>
-(function(){const root=document.documentElement,button=document.getElementById('bottega-top'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let stopped=false,started=false,timer=0,frame=0,previous=null,position=0;function showButton(){button.hidden=false}function syncLabel(){const label=root.lang==='en'?'Back to top':'Torna in alto';button.setAttribute('aria-label',label);button.title=label}syncLabel();new MutationObserver(syncLabel).observe(root,{attributes:true,attributeFilter:['lang']});function stop(){stopped=true;clearTimeout(timer);cancelAnimationFrame(frame);root.classList.remove('bottega-auto-scrolling')}function onScroll(){if(window.scrollY>0)showButton();if(!started&&window.scrollY>20)stop()}window.addEventListener('scroll',onScroll,{passive:true});['touchstart','pointerdown','mousedown','wheel','keydown'].forEach(event=>window.addEventListener(event,stop,{passive:true,capture:true}));document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});if(reduced.addEventListener)reduced.addEventListener('change',()=>{if(reduced.matches)stop()});button.addEventListener('click',()=>{stop();window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'})});function tick(now){if(stopped)return;const max=Math.max(0,root.scrollHeight-window.innerHeight);if(previous===null)previous=now;position=Math.min(max,position+Math.min(now-previous,50)*0.028125);previous=now;window.scrollTo({top:position,behavior:'instant'});if(position>=max){stop();return}frame=requestAnimationFrame(tick)}function start(){if(stopped||reduced.matches||document.hidden||window.scrollY>20||location.hash||root.scrollHeight<=window.innerHeight)return;started=true;position=window.scrollY;showButton();root.classList.add('bottega-auto-scrolling');frame=requestAnimationFrame(tick)}function arm(){if(!stopped)timer=setTimeout(start,5000)}if(document.readyState==='complete')arm();else window.addEventListener('load',arm,{once:true});onScroll()})();
+(function(){const root=document.documentElement,button=document.getElementById('bottega-top'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let stopped=false,started=false,timer=0,frame=0,previous=null,position=0;function showButton(){button.hidden=window.scrollY<window.innerHeight*.9}function syncLabel(){const label=root.lang==='en'?'Back to top':'Torna in alto';button.setAttribute('aria-label',label);button.title=label}syncLabel();new MutationObserver(syncLabel).observe(root,{attributes:true,attributeFilter:['lang']});function stop(){stopped=true;clearTimeout(timer);cancelAnimationFrame(frame);root.classList.remove('bottega-auto-scrolling')}function onScroll(){showButton();if(!started&&window.scrollY>20)stop()}window.addEventListener('scroll',onScroll,{passive:true});['touchstart','pointerdown','mousedown','wheel','keydown'].forEach(event=>window.addEventListener(event,stop,{passive:true,capture:true}));document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});if(reduced.addEventListener)reduced.addEventListener('change',()=>{if(reduced.matches)stop()});button.addEventListener('click',()=>{stop();window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'})});function tick(now){if(stopped)return;const max=Math.max(0,root.scrollHeight-window.innerHeight);if(previous===null)previous=now;position=Math.min(max,position+Math.min(now-previous,50)*0.028125);previous=now;window.scrollTo({top:position,behavior:'instant'});if(position>=max){stop();return}frame=requestAnimationFrame(tick)}function start(){if(stopped||reduced.matches||document.hidden||window.scrollY>20||location.hash||root.scrollHeight<=window.innerHeight)return;started=true;position=window.scrollY;showButton();root.classList.add('bottega-auto-scrolling');frame=requestAnimationFrame(tick)}function arm(){if(!stopped)timer=setTimeout(start,5000)}if(document.readyState==='complete')arm();else window.addEventListener('load',arm,{once:true});onScroll()})();
 </script></body></html>
