@@ -38,7 +38,7 @@ Firma: Marco Aurelio + ChatGPT (modello)
 4. **Nessun tracciamento.** Non aggiungere statistiche, pixel, cookie, moduli, mappe o video incorporati, né script da altri siti. Nei link non aggiungere parametri `utm_`.
 5. **Niente copie di backup nella cartella.** Si aprirebbero da internet con i prezzi vecchi. GitHub conserva già ogni versione. Se serve una copia, creare un branch.
 6. **Conversazioni con clienti** solo con il loro permesso, senza nome, numero o foto profilo.
-7. **Non togliere** dalle pagine `description`, `canonical` e i tag `og:`, e non cancellare `robots.txt`, `sitemap.xml`, `404.html`, `_redirects`.
+7. **Non togliere** dalle pagine `description`, `canonical`, `google-site-verification` e i tag `og:`, e non cancellare `robots.txt`, `sitemap.xml`, `404.html`, `_redirects`.
 8. **Questo repository è pubblico.** Non scriverci nulla di privato, nemmeno nei registri o nei commit.
 
 ## Impaginazione

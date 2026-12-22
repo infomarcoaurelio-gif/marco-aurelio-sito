@@ -6,6 +6,14 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 
 ## Registro
 
+### 22/12/2026: codice di verifica per Google Search Console
+
+- **Firma:** Leo + Claude Code (Opus 5.6)
+- **Cosa è cambiato:** nella home c'è il codice che permette a Google di verificare il sito in Search Console. Non si vede nella pagina e non raccoglie dati sui visitatori.
+- **Perché:** Search Console mostra con quali ricerche il sito compare su Google e se ci sono errori. Serve anche per inviare la sitemap.
+- **File toccati:** `index.html`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`
+- **Da ricontrollare:** il codice deve restare nella pagina, altrimenti la verifica decade.
+
 ### 23/12/2026: versione computer allineata e bottone "torna in alto"
 
 - **Firma:** Leo + Claude Code (Opus 5.6)
