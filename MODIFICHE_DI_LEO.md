@@ -6,6 +6,17 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 
 ## Registro
 
+### 22/12/2026: icona del sito e anteprima per i social
+
+- **Firma:** Leo + Claude Code (Opus 5.6)
+- **Cosa è cambiato:**
+  - Icona nella scheda del browser e sulla schermata del telefono, ritagliata dalla foto di Marco Aurelio già presente nel sito.
+  - Quando si condivide il link compare un'immagine grande dell'anello, nelle misure usate dai social (1200x630).
+  - Corretta la data di due voci di questo registro: erano del 22/12, non del 23/12.
+- **Perché:** l'icona mancava e l'anteprima non indicava misure e formato.
+- **File toccati:** `index.html`, `en.html`, `404.html`, `favicon.ico`, `icon-192.png`, `apple-touch-icon.png`, `assets/anteprima-social.jpg`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`
+- **Da ricontrollare:** a fine gennaio 2027, se Google mostra l'icona nei risultati.
+
 ### 22/12/2026: codice di verifica per Google Search Console
 
 - **Firma:** Leo + Claude Code (Opus 5.6)
@@ -14,7 +25,7 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 - **File toccati:** `index.html`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`
 - **Da ricontrollare:** il codice deve restare nella pagina, altrimenti la verifica decade.
 
-### 23/12/2026: versione computer allineata e bottone "torna in alto"
+### 22/12/2026: versione computer allineata e bottone "torna in alto"
 
 - **Firma:** Leo + Claude Code (Opus 5.6)
 - **Cosa è cambiato:**
@@ -27,7 +38,7 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 - **File toccati:** `index.html`, `en.html`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`
 - **Da ricontrollare:** niente di datato. A ogni sezione nuova, guardare la pagina sia dal telefono sia dal computer.
 
-### 23/12/2026: prezzi di `/en` uguali alla home
+### 22/12/2026: prezzi di `/en` uguali alla home
 
 - **Firma:** Leo + Claude Code (Opus 5.6)
 - **Cosa è cambiato:** la pagina `/en` aveva ancora prezzi e offerte vecchi. Ora sono gli stessi della home, in italiano e in inglese:
