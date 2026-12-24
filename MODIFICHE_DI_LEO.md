@@ -6,6 +6,19 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 
 ## Registro
 
+### 24/12/2026: `/en` in inglese, copie vecchie in archivio, vecchio indirizzo
+
+- **Firma:** Leo + Claude Code (Opus 5.6)
+- **Cosa è cambiato:**
+  - `/en` ha il testo inglese già nel codice. Prima nel codice c'era l'italiano e uno script lo cambiava all'apertura. Per chi visita non cambia nulla: testi, prezzi e bottone sono gli stessi.
+  - Home e `/en` indicano a Google di essere la stessa pagina in due lingue (`hreflang`).
+  - `/home-page`, probabilmente di un sito precedente, porta alla home. Prima dava errore.
+  - Messaggio per il ChatGPT di Marco Aurelio in cima ad `AGENTS.md`.
+  - 165 file vecchi (copie di pagine e foto, README, note) tolti da `main` e conservati nel branch `archivio-copie-vecchie`. Le pagine non li usavano.
+- **Perché:** avviso di Search Console del 24/12 su `/home-page`. Con il testo inglese nel codice, `/en` si legge in inglese anche per chi non esegue gli script, e Google non rischia di scambiarla per una copia della home. Le copie vecchie confondevano chi modifica il sito.
+- **File toccati:** `en.html`, `index.html`, `_redirects`, `AGENTS.md`, `MODIFICHE_DI_LEO.md`, più i file spostati.
+- **Da ricontrollare:** a fine gennaio 2027 in Search Console: `/home-page` non è più tra le pagine duplicate e `/en` è ancora indicizzata.
+
 ### 22/12/2026: icona del sito e anteprima per i social
 
 - **Firma:** Leo + Claude Code (Opus 5.6)

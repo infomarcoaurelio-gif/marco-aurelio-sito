@@ -1,4 +1,7 @@
-# Copie vecchie e note interne: restano nel repository ma non si aprono piu dal sito.
+# Vecchio indirizzo ancora noto a Google.
+/home-page / 301
+
+# Copie vecchie (ora nel branch archivio-copie-vecchie) e note interne: chi apre il vecchio indirizzo arriva alla home.
 /Astra.txt / 301
 /Astra.txt.old / 301
 /CAD_BOTTEGA_013.txt / 301
