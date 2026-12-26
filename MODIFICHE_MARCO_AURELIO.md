@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 26/12/2026: fotografie degli inviti consegnati
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** due miniature delle fotografie originali degli inviti 001 e 002, ingrandibili al tocco; ritagliate per eliminare lo sfondo e i dati di rete. Presenti in italiano e inglese.
+- **File toccati:** `index.html`, `en.html`, `assets/invito-001.webp`, `assets/invito-002.webp`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** apertura delle miniature.
+
 ### 26/12/2026: inviti regalo per esperienze in Bottega
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
