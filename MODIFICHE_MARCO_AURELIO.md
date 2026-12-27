@@ -21,6 +21,14 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 27/12/2026: testi più brevi e leggibili
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** titolo «Bottega non è un Negozio.»; testi di presentazione, workshop, inviti, apprendistato e FAQ sintetizzati in italiano e inglese. Prezzi e condizioni conservati; foto, link e stile invariati.
+- **Perché:** rendere le informazioni più rapide da leggere, soprattutto da telefono.
+- **File toccati:** `index.html`, `en.html`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** impaginazione dal telefono e dal computer.
+
 ### 26/12/2026: fotografie degli inviti consegnati
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
