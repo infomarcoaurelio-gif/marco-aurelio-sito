@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 31/12/2026: accessi diretti ai servizi
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** pulsanti distinti per esperienze regalo, fedi, workshop per due, apprendistato, CAD, riparazioni e recupero, commissioni su misura. Rimandi alle sezioni esistenti, in italiano e inglese; galleria, prezzi e altre informazioni invariati.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** collegamenti e impaginazione dal telefono.
+
 ### 31/12/2026: nuova homepage e galleria residente
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)

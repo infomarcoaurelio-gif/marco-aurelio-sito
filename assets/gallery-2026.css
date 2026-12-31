@@ -41,3 +41,12 @@
 .ba-dialog .ba-contact{display:inline-block;margin-top:12px;background:var(--gold);color:#191919;border-color:var(--gold)}
 @media(max-width:350px){#ba-header .brand{font-size:5.7vw}#ba-header .lang{padding:10px 7px}#ba-header .ba-access a{font-size:12px}#ba-header .ba-nav{gap:4px}}
 @media(min-width:681px){#ba-header{padding-inline:clamp(15px,4vw,55px)}#ba-rail{padding-inline:clamp(15px,4vw,55px)}#ba-intro{padding-inline:clamp(15px,4vw,55px)}#ba-all{left:clamp(15px,4vw,55px)}}
+
+/* Direct access to the Bottega services; one easily tapped row on phones. */
+#ba-intro .ba-services{display:grid;grid-template-columns:1fr;gap:6px;margin-top:12px}
+#ba-intro .ba-services a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 12px;border:1px solid #736555;background:#232323;border-radius:4px;color:var(--gold);font:bold 16px/1.3 Arial,sans-serif}
+#ba-intro .ba-services a:nth-child(even){background:#383633}
+#ba-intro .ba-services a:first-child{border-color:var(--gold);background:#292520}
+#ba-intro .ba-services a:hover,#ba-intro .ba-services a:focus-visible{border-color:var(--gold);background:#3d352a}
+#ba-intro .ba-service-icon{flex-shrink:0;font:20px/1 Arial,sans-serif}
+@media(min-width:681px){#ba-intro .ba-services{grid-template-columns:repeat(2,minmax(0,1fr))}#ba-intro .ba-services a:first-child{grid-column:1/-1}}
