@@ -21,6 +21,15 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 31/12/2026: nuova homepage e galleria residente
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** testata compatta, 51 opere nella galleria residente, Arabesco Nero originale in apertura, miniature e dettaglio centrato a richiesta. Testi e interfaccia in italiano e inglese; collegamenti e contenuti delle altre sezioni conservati.
+- **Perché:** consentire anche a chi non usa i social di esplorare le opere direttamente sul sito.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `assets/gallery-2026.js`, `assets/opere/`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Backup:** branch `backup-homepage-2026-12-31`.
+- **Da ricontrollare:** resa sui dispositivi reali e pubblicazione Cloudflare.
+
 ### 27/12/2026: testi più brevi e leggibili
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
@@ -43,3 +52,4 @@ Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da q
 - **Perché:** rendere disponibile la nuova proposta regalo sul sito.
 - **File toccati:** `index.html`, `en.html`, `MODIFICHE_MARCO_AURELIO.md`.
 - **Da ricontrollare:** impaginazione e condizioni commerciali della proposta.
+

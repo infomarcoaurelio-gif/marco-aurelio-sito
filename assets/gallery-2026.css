@@ -1,0 +1,43 @@
+/* Approved compact homepage and self-hosted gallery. Scoped to avoid changing later sections. */
+#ba-header{max-width:1180px;padding:10px 18px 8px;margin:auto}
+#ba-header .brandbar{padding:0;gap:8px;display:flex;align-items:center;justify-content:space-between}
+#ba-header .brand{font:bold clamp(22px,5.8vw,40px)/1.05 Georgia,serif;letter-spacing:-.035em;white-space:nowrap;min-width:0}
+#ba-header .brand small{font:bold 11px/13px Arial,sans-serif;letter-spacing:3px;margin-top:5px;text-transform:uppercase}
+#ba-header .lang{font:bold 14px/1.15 Arial,sans-serif;padding:10px;flex-shrink:0;letter-spacing:0;border-radius:4px}
+#ba-header .ba-access{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0 9px;font:bold 13px/14px Arial,sans-serif;min-height:34px;color:#d9cdbd}
+#ba-header .ba-access .time{display:block;color:var(--gold);font-size:clamp(19px,6vw,28px);line-height:20px;letter-spacing:-.04em;white-space:nowrap}
+#ba-header .ba-access a{font-size:clamp(12px,3.8vw,17px);white-space:nowrap;text-decoration:underline}
+#ba-header .ba-nav{display:flex;gap:7px}
+#ba-header .ba-nav a{flex:1;min-width:0;font:bold clamp(11px,3.3vw,14px)/1.2 Arial,sans-serif;text-align:center;padding:10px 5px;color:var(--paper);border:1px solid #736555;border-radius:4px;white-space:nowrap}
+#ba-header .ba-nav .wa{background:var(--gold);color:#191919;border-color:var(--gold)}
+#ba-gallery{max-width:1180px;margin:auto;padding:7px 0 5px;border-top:1px solid #51483e;position:relative;font:16px Arial,sans-serif}
+#ba-rail{display:flex;overflow-x:auto;gap:9px;padding:0 18px 2px;scroll-snap-type:x mandatory;scrollbar-color:#887052 #262626}
+.ba-tile{min-width:0;border:0;padding:0;background:none;color:#d4c3ab;text-align:left;font:12px Arial,sans-serif;cursor:pointer}
+#ba-rail .ba-tile{flex:0 0 clamp(130px,40vw,235px);scroll-snap-align:center}
+.ba-tile img{width:100%;height:auto;aspect-ratio:6/7;object-fit:cover;display:block;background:#252321}
+.ba-tile span{display:block;padding:5px 0}
+#ba-all{position:absolute;left:8px;bottom:35px;display:flex;align-items:center;gap:6px;padding:6px 8px;background:#191919ed;color:var(--gold);border:1px solid var(--gold);border-radius:5px;font:bold 11px Arial,sans-serif;z-index:2;box-shadow:0 2px 9px #0008}
+#ba-all svg{width:14px;height:14px}
+#ba-intro{display:block;max-width:1180px;margin:auto;background:#303030;padding:25px 20px 34px;min-height:0}
+#ba-intro .ba-copy{max-width:1060px;margin:auto}
+#ba-intro h1{font:400 clamp(38px,9vw,66px)/1.04 Georgia,serif;letter-spacing:normal;margin:0 0 15px}
+#ba-intro h1 em{font-style:italic}
+#ba-intro .ba-identity{color:var(--gold);font:bold clamp(21px,5.4vw,32px)/1.25 Arial,sans-serif;margin:0 0 16px}
+#ba-intro p{font:21px/1.45 Arial,sans-serif;max-width:700px;margin:12px 0 20px}
+#ba-intro .ba-cta{display:block;border-bottom:1px solid var(--gold);padding:10px 0;color:var(--gold);font:bold 16px/1.3 Arial,sans-serif}
+.ba-dialog{background:#171717;color:#eee9df;border:1px solid #736555;width:min(94vw,800px);max-width:94vw;max-height:92dvh;padding:15px;overflow:auto;font:16px/1.25 Arial,sans-serif}
+.ba-dialog::backdrop{background:#000d}
+.ba-dialog button:not(.ba-tile),.ba-contact{font:16px/1.2 Arial,sans-serif;cursor:pointer;background:transparent;color:inherit;border:1px solid #736555;border-radius:4px;padding:10px 14px}
+.ba-dialog .ba-dialogtop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+#ba-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px}
+#ba-picture{width:100%;max-height:65vh;overflow:hidden}
+#ba-picture img{width:100%;max-height:65vh;object-fit:contain;display:block;cursor:zoom-in}
+#ba-picture.ba-zoomed{overflow:auto;max-height:65vh;touch-action:pan-x pan-y;overscroll-behavior:contain}
+#ba-picture.ba-zoomed img{width:220%;max-width:none;max-height:none;object-fit:initial;cursor:grab}
+#ba-zoom{margin-top:8px;color:var(--gold)}
+#ba-hint{display:none;color:#bcb4a8;font-size:12px;margin:6px 0 0}
+#ba-picture.ba-zoomed+#ba-hint{display:block}
+.ba-dialog .ba-viewnav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.ba-dialog .ba-contact{display:inline-block;margin-top:12px;background:var(--gold);color:#191919;border-color:var(--gold)}
+@media(max-width:350px){#ba-header .brand{font-size:5.7vw}#ba-header .lang{padding:10px 7px}#ba-header .ba-access a{font-size:12px}#ba-header .ba-nav{gap:4px}}
+@media(min-width:681px){#ba-header{padding-inline:clamp(15px,4vw,55px)}#ba-rail{padding-inline:clamp(15px,4vw,55px)}#ba-intro{padding-inline:clamp(15px,4vw,55px)}#ba-all{left:clamp(15px,4vw,55px)}}
