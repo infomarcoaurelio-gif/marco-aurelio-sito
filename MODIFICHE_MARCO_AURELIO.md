@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 02/01/2027: testata e galleria fisse durante lo scorrimento verticale
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** testata e galleria restano fisse in alto mentre il contenuto dal manifesto in giù scorre verticalmente. Scorrimento automatico orizzontale dopo 2 secondi, verticale dopo 5; ancoraggi compensati per la testata. Su finestre eccezionalmente basse la testata torna normale per lasciare leggibile la pagina. Testi, immagini, prezzi e collegamenti invariati.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** leggibilità del contenuto e collegamenti su smartphone e computer.
+
 ### 02/01/2027: scorrimento orizzontale automatico della galleria
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)

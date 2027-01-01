@@ -72,3 +72,10 @@
 #ba-pause[hidden]{display:none}
 @media(max-width:680px){#ba-pause{bottom:27px}}
 @media(min-width:681px){#ba-pause{right:clamp(15px,4vw,55px)}}
+
+/* Fixed upper display: document scrolls normally below the gallery. */
+#ba-fixed-top{position:sticky;top:0;z-index:8;background:var(--dark)}
+html{scroll-padding-top:calc(var(--ba-fixed-height,0px) + 18px)}
+/* In very short viewports keep a usable reading area instead of covering the content. */
+html.ba-short-viewport #ba-fixed-top{position:static}
+html.ba-short-viewport{scroll-padding-top:18px}
