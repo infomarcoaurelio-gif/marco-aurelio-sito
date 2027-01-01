@@ -50,3 +50,18 @@
 #ba-intro .ba-services a:hover,#ba-intro .ba-services a:focus-visible{border-color:var(--gold);background:#3d352a}
 #ba-intro .ba-service-icon{flex-shrink:0;font:20px/1 Arial,sans-serif}
 @media(min-width:681px){#ba-intro .ba-services{grid-template-columns:repeat(2,minmax(0,1fr))}#ba-intro .ba-services a:first-child{grid-column:1/-1}}
+
+/* Telefono: titolo e accessi ai servizi visibili nella prima schermata. */
+@media(max-width:680px){
+ #ba-header .ba-nav a{padding-block:8px}
+ #ba-gallery{padding:4px 0 3px}
+ #ba-rail{gap:7px;padding:0 18px 1px}
+ #ba-rail .ba-tile{flex-basis:clamp(94px,28vw,150px)}
+ #ba-rail .ba-tile span{padding:3px 0}
+ #ba-all{bottom:27px}
+ #ba-intro{padding:10px 20px 20px}
+ #ba-intro h1{font-size:clamp(30px,8.2vw,38px);line-height:1.04;margin-bottom:5px}
+ #ba-intro p{font-size:17px;line-height:1.24;margin:4px 0 6px}
+ #ba-intro .ba-identity{font-size:clamp(18px,4.8vw,22px);line-height:1.18;margin:0 0 6px}
+ #ba-intro .ba-services-title{font-size:clamp(18px,5.1vw,24px);line-height:1.15;margin:6px 0;padding-top:6px}
+}
