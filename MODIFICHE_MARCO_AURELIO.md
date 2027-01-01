@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 02/01/2027: scorrimento orizzontale automatico della galleria
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** la striscia delle opere inizia a scorrere lentamente dopo 2 secondi, si ripete in ciclo e si arresta all’interazione del visitatore. Pulsante di arresto nella galleria, rispetto delle preferenze di movimento ridotto; griglia, 51 opere, zoom, testi e disposizione invariati.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `assets/gallery-2026.js`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** movimento, arresto, apertura opere su telefono e computer.
+
 ### 02/01/2027: fascia avorio per il titolo dei servizi
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)

@@ -23,4 +23,51 @@ picture.addEventListener('pointercancel',()=>{down=null;});
 picture.addEventListener('pointerup',e=>{if(!down||down.id!==e.pointerId)return;const d=down;down=null;const dx=e.clientX-d.x,dy=e.clientY-d.y;if(d.zoom||zoomed)return;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){display(current+(dx<0?1:-1));return;}if(Math.hypot(dx,dy)<12&&e.target.tagName==='IMG')toggleZoom();});
 picture.addEventListener('click',e=>{if(e.detail===0&&!zoomed&&e.target.tagName==='IMG')toggleZoom();});
 document.addEventListener('keydown',e=>{if(!viewer.open)return;if(e.key==='ArrowRight'&&!zoomed){e.preventDefault();display(current+1)}else if(e.key==='ArrowLeft'&&!zoomed){e.preventDefault();display(current-1)}});new MutationObserver(updateLabels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});updateLabels();
+
+/* Continuous horizontal preview. The full gallery always contains the original 51 works. */
+(function autoplayRail(){
+ const region=document.getElementById('ba-gallery'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const originals=Array.from(rail.children),pause=document.getElementById('ba-pause');
+ let stopped=false,frame=0,timer=0,previous=null,position=0,clones=[],visible=true;
+ const setPauseLabel=()=>{const label=english()?'Pause gallery':'Ferma la galleria';pause.setAttribute('aria-label',label);pause.title=label};
+ setPauseLabel();new MutationObserver(setPauseLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ function clearClones(){clones.forEach(el=>el.remove());clones=[];}
+ function stop(){
+  if(stopped)return;stopped=true;clearTimeout(timer);cancelAnimationFrame(frame);pause.hidden=true;
+  const firstClone=clones[0];
+  if(firstClone&&firstClone.offsetLeft>=rail.scrollLeft+rail.clientWidth)clearClones();
+  rail.classList.remove('ba-autoplay');
+ }
+ function extend(){
+  if(clones.length)return;
+  const step=originals[1].offsetLeft-originals[0].offsetLeft;
+  const count=Math.min(originals.length,Math.ceil(rail.clientWidth/Math.max(1,step))+2);
+  clones=originals.slice(0,count).map(tile=>{const clone=tile.cloneNode(true);clone.tabIndex=-1;clone.setAttribute('aria-hidden','true');clone.querySelector('img').loading='lazy';return clone});
+  rail.append(...clones);
+ }
+ function tick(now){
+  if(stopped)return;
+  const elapsed=previous===null?0:Math.min(now-previous,50);previous=now;
+  if(visible&&!document.hidden){
+   const step=originals[1].offsetLeft-originals[0].offsetLeft;
+   position+=elapsed*Math.max(28,Math.min(58,step/4))/1000;
+   if(!clones.length&&position>=rail.scrollWidth-rail.clientWidth*2)extend();
+   if(clones.length){const cycle=clones[0].offsetLeft-originals[0].offsetLeft;if(cycle>0&&position>=cycle){position%=cycle;rail.scrollLeft=position;clearClones();}}
+   rail.scrollLeft=position;
+  }
+  frame=requestAnimationFrame(tick);
+ }
+ function start(){
+  if(stopped||reduced.matches||originals.length<2||rail.scrollLeft>0||document.hidden){stop();return;}
+  position=rail.scrollLeft;rail.classList.add('ba-autoplay');pause.hidden=false;frame=requestAnimationFrame(tick);
+ }
+ ['pointerdown','touchstart','wheel','keydown','focusin'].forEach(event=>region.addEventListener(event,stop,{passive:true,capture:true}));
+ region.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')stop();});
+ pause.addEventListener('click',stop);
+ if(reduced.addEventListener)reduced.addEventListener('change',()=>{if(reduced.matches)stop()});
+ if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;previous=null;}).observe(region);
+ document.addEventListener('visibilitychange',()=>{previous=null});
+ // Start exactly 2 seconds after this initialisation, unless the visitor has interacted.
+ if(!reduced.matches)timer=setTimeout(start,2000);
+})();
 })();

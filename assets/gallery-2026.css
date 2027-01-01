@@ -65,3 +65,10 @@
  #ba-intro .ba-identity{font-size:clamp(18px,4.8vw,22px);line-height:1.18;margin:0 0 6px}
  #ba-intro .ba-services-title{font-size:clamp(14px,4.35vw,19px);line-height:1.15;margin:6px 0;padding:5px 4px}
 }
+
+/* Horizontal autoplay uses native scrolling; no change to the gallery's height. */
+#ba-rail.ba-autoplay{scroll-snap-type:none;scroll-behavior:auto}
+#ba-pause{position:absolute;right:8px;bottom:35px;z-index:2;display:grid;place-items:center;min-width:30px;min-height:30px;padding:4px;background:#191919ed;color:var(--gold);border:1px solid var(--gold);border-radius:5px;font:bold 15px/1 Arial,sans-serif;cursor:pointer}
+#ba-pause[hidden]{display:none}
+@media(max-width:680px){#ba-pause{bottom:27px}}
+@media(min-width:681px){#ba-pause{right:clamp(15px,4vw,55px)}}
