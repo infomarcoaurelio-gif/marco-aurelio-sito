@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 02/01/2027: fascia avorio per il titolo dei servizi
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** titolo Gioielli · Workshop · Servizi ↓ in nero grassetto su fascia avorio, centrato; stesso ingombro della prima schermata. Modifica bilingue, menu e contenuti invariati.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** resa su smartphone.
+
 ### 01/01/2027: compattazione della prima schermata mobile
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
