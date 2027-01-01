@@ -21,6 +21,13 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 01/01/2027: testata più compatta e titolo dei servizi
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** eliminata la riga Orafo · Roma; spostato il collegamento WhatsApp sotto Solo su appuntamento; ridotti gli spazi nella testata e nel manifesto; aggiunto il titolo Gioielli · Workshop · Servizi ↓ sopra i pulsanti; rinominato il workshop individuale di oreficeria. Modifica bilingue, prezzi, fotografie e destinazioni dei collegamenti invariati.
+- **File toccati:** `index.html`, `en.html`, `assets/gallery-2026.css`, `MODIFICHE_MARCO_AURELIO.md`.
+- **Da ricontrollare:** resa sul telefono e sul computer.
+
 ### 31/12/2026: accessi diretti ai servizi
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
