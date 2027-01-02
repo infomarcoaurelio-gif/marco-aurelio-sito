@@ -21,6 +21,12 @@ Le regole per modificare il sito e firmare i commit sono in `AGENTS.md`. Questo 
 Le modifiche fino al 21/12/2026 sono nella cronologia dei commit su GitHub. Da qui in poi si aggiungono le voci nuove, sotto questa riga.
 
 
+### 02/01/2027: durata minima del workshop individuale
+
+- **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
+- **Cosa è cambiato:** minimo due ore anche nelle lezioni successive, terza ora facoltativa; primo incontro minimo 230 € invariato. Chiarita la durata complessiva libera del percorso. Aggiornate entrambe le lingue e le FAQ.
+- **File toccati:** `index.html`, `en.html`, `MODIFICHE_MARCO_AURELIO.md`.
+
 ### 02/01/2027: chiarimento sulla terza ora del workshop individuale
 
 - **Firma:** Marco Aurelio + ChatGPT (GPT-6.2)
